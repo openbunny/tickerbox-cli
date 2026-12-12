@@ -12,6 +12,6 @@ jobs:
     permissions:
       contents: read
       id-token: write # signs published Scorecard results
-    uses: openbunny/.github/.github/workflows/reusable-scorecard.yml@2383033519e5dd89bfd4e832659933a145e7acde # v0.2.0
+    uses: openbunny/.github/.github/workflows/reusable-scorecard.yml@3c9b0fe1e1ca315f622e3083f8019a6b15f0617a # v0.4.0
     with:
       publish: true
